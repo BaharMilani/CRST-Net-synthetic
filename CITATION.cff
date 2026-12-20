@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the versioned software artifact. Add the registered Zenodo DOI after archival publication.
+title: 'CRST-Net: Certified Mask-Aware Digital Topology and Robust Anchored Counterfactuals — Synthetic Research Prototype'
+type: software
+version: 0.1.0
+authors:
+- family-names: Milani
+  given-names: Bahar
+  affiliation: Bandirma Onyedi Eylul University, Department of Computer Engineering, Turkey
+  orcid: https://orcid.org/0000-0002-5295-4215
+- family-names: Hosseinpour
+  given-names: Sara
+  affiliation: Tabriz University, Department of Psychology, Iran
+abstract: 'Research code and reproducibility suite for synthetic drawing-like geometric experiments: fixed and constrained learned filtrations, mask-aware planar topology, H1 lifetime certificates, robust anchored counterfactual edits, and baseline comparisons. No human participant data, clinical validation, or child-neglect classifier.'
+keywords:
+- persistent homology
+- digital topology
+- mask-aware filtration
+- counterfactual explanation
+- synthetic benchmark
+- reproducibility
+license: MIT

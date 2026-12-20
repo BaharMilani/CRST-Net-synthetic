@@ -1,0 +1,50 @@
+{
+  "pixel_raw": {
+    "val_accuracy": 0.95,
+    "C": 0.1
+  },
+  "hog_raw": {
+    "val_accuracy": 0.95,
+    "C": 0.1
+  },
+  "geometry_raw": {
+    "val_accuracy": 0.9833333333333333,
+    "C": 10
+  },
+  "span75_ph_raw": {
+    "val_accuracy": 0.9833333333333333,
+    "C": 0.1
+  },
+  "learned_ph_raw": {
+    "val_accuracy": 0.9833333333333333,
+    "C": 0.1
+  },
+  "lanczos_ph_raw": {
+    "val_accuracy": 0.9666666666666667,
+    "C": 0.1
+  },
+  "pixel_mask": {
+    "val_accuracy": 0.38333333333333336,
+    "C": 1
+  },
+  "hog_mask": {
+    "val_accuracy": 0.4,
+    "C": 1
+  },
+  "geometry_mask": {
+    "val_accuracy": 0.9833333333333333,
+    "C": 1
+  },
+  "span75_ph_mask": {
+    "val_accuracy": 0.9666666666666667,
+    "C": 1
+  },
+  "learned_ph_mask": {
+    "val_accuracy": 0.9666666666666667,
+    "C": 1
+  },
+  "lanczos_ph_mask": {
+    "val_accuracy": 0.8333333333333334,
+    "C": 10
+  }
+}

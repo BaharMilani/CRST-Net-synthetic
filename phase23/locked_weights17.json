@@ -1,0 +1,18 @@
+{
+  "candidate": 53,
+  "basis": [
+    "min",
+    "q25",
+    "span75",
+    "span100",
+    "mean"
+  ],
+  "quarters": [
+    1,
+    2,
+    1,
+    0,
+    0
+  ],
+  "validation_constraint_met": false
+}

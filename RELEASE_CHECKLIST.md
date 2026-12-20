@@ -1,0 +1,12 @@
+# Release gate (maintainer)
+- [x] Enter supplied author names, author order, affiliations and Bahar Milani ORCID.
+- [x] Record approval of MIT and CC BY 4.0 for software and synthetic data; license text included.
+- [x] Prepare consistent CITATION.cff, .zenodo.json and provisional BibTeX.
+- [ ] Confirm Sara Hosseinpour ORCID if available, any required institutional rights-holder attribution, funding and contributor consent.
+- [ ] Check target journal preprint/open-data and double-anonymous review rules.
+- [x] Local reproducibility suite executed for scientific payload inherited unchanged from RC1; see VERIFICATION.md.
+- [ ] Independently validate CFF with cffconvert and run GitHub Actions after repository creation.
+- [ ] Inspect staged files and history; no real participant data, keys, consent forms, private reports or paths.
+- [ ] Create a clean private repository; do not import prior broader project history. Use only approved release files.
+- [ ] After final author/journal clearance enable public access and Zenodo integration, tag/release v0.1.0, verify version DOI.
+- [ ] Create the separate data record, verify DOI, add reciprocal relationships to both records, cite actual version DOIs.

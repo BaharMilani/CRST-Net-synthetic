@@ -1,0 +1,28 @@
+{
+  "title": "CRST-Net: Certified Mask-Aware Digital Topology and Robust Anchored Counterfactuals — Synthetic Research Prototype",
+  "upload_type": "software",
+  "description": "Research code and reproducibility suite for synthetic drawing-like geometric experiments: fixed and constrained learned filtrations, mask-aware planar topology, H1 lifetime certificates, robust anchored counterfactual edits, and baseline comparisons. No human participant data, clinical validation, or child-neglect classifier.",
+  "creators": [
+    {
+      "name": "Milani, Bahar",
+      "affiliation": "Bandirma Onyedi Eylul University, Department of Computer Engineering, Turkey",
+      "orcid": "0000-0002-5295-4215"
+    },
+    {
+      "name": "Hosseinpour, Sara",
+      "affiliation": "Tabriz University, Department of Psychology, Iran"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "persistent homology",
+    "digital topology",
+    "mask-aware filtration",
+    "counterfactual explanation",
+    "synthetic benchmark",
+    "reproducibility"
+  ],
+  "language": "eng"
+}
